@@ -9,3 +9,5 @@ Branch: A separate line of work, so experiments never touch the main version.
 Remote: A copy of the repository on another computer. On GitHub it is usually called origin.
 
 Pull request: A proposal to merge one branch into another, where others review the change.
+
+This is the summary of the process.
