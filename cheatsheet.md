@@ -1,0 +1,3 @@
+- `git log --oneline`: list commits in short form
+- `git clone URL`: copy a repo from GitHub
+- `git switch -c NAME`: create a branch and move to it
