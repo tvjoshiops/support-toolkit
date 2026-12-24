@@ -158,6 +158,8 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+private/
+customer_*.csv
 
 # Conda environments
 conda-meta/
